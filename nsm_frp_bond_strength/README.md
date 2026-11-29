@@ -87,7 +87,7 @@ $$P_u = -61.6788 + 0.4624 f'_c + 0.1404 L_b + 1.9932 D_f + 0.1038 E_f + 0.0094 f
 
 | Figure | File Name | Description |
 |---|---|---|
-| **Fig. 1** | [`fig1_variable_distributions.png`](./plots/fig1_variable_distributions.png) | 11 donut charts with Min, Max, Mean & SD cyan summary boxes |
+| **Fig. 1** | [`fig1_variable_distributions.png`](./plots/fig1_variable_distributions.png) | 11 pie charts with Min, Max, Mean & SD cyan summary boxes |
 | **Fig. 2** | [`fig2_categorical_contributions.png`](./plots/fig2_categorical_contributions.png) | Categorical breakdown of FRP bar types, surfaces, and 16 failure modes |
 | **Fig. 4–9** | [`fig4_to_9_ml_models_diagnostics.png`](./plots/fig4_to_9_ml_models_diagnostics.png) | 3-panel diagnostic plots (Scatter, Error Frequency, Performance Ratio) for all 6 ML models |
 | **Fig. 8** | [`fig8_xgb_diagnostics.png`](./plots/fig8_xgb_diagnostics.png) | Standalone 3-panel diagnostic plot for best-performing **XGBoost** (85.34% on-line, 87.98% best PR) |
